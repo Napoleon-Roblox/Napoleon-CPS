@@ -1,1 +1,3 @@
-
+allowedUserIds = {
+    63327,
+}
