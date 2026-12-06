@@ -8,4 +8,6 @@ allowedUserIds = {
     52056,
     931360,
     782878,
+    580048
 }
+-- PROXY JIR INI
