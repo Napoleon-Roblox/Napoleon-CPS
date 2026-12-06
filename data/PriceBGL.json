@@ -1,1 +1,18 @@
-
+{
+  "World Lock": {
+    "id": 242,
+    "price": 0.1
+  },
+  "Diamond Lock": {
+    "id": 1796,
+    "price": 10
+  },
+  "Blue Gem Lock": {
+    "id": 7188,
+    "price": 1000
+  },
+  "Black Gem Lock": {
+    "id": 11550,
+    "price": 93000
+  }
+}
