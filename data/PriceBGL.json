@@ -3,28 +3,28 @@
     "id": 242,
     "price": {
       "idr": 0.1,
-      "usd": 0.0001
+      "usd": 0.0000055
     }
   },
   "Diamond Lock": {
     "id": 1796,
     "price": {
       "idr": 10,
-      "usd": 0.001
+      "usd": 0.00055
     }
   },
   "Blue Gem Lock": {
     "id": 7188,
     "price": {
-      "idr": 1000,
-      "usd": 0.1
+      "idr": 950,
+      "usd": 0.0525
     }
   },
   "Black Gem Lock": {
     "id": 11550,
     "price": {
       "idr": 93000,
-      "usd": 9.3
+      "usd": 5.138
     }
   }
 }
